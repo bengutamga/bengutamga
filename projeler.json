@@ -161,6 +161,12 @@
           "repo": "kimlik-merkezi",
           "ikon": "fingerprint",
           "aciklama": "Collects your digital traces on your own computer and gives search and AI tools read-only access."
+        },
+        {
+          "ad": "Klip Ayırıcı",
+          "repo": "klip-ayirici",
+          "ikon": "scissors",
+          "aciklama": "Splits compilation videos into their clips: drop a video, get one file per clip, lossless."
         }
       ]
     },

@@ -40,13 +40,13 @@
 
 ## 🆕 Latest releases
 
+- **[Klip Ayırıcı v1.0.0](https://github.com/bengutamga/klip-ayirici/releases/tag/v1.0.0)** · December 14, 2026
 - **[Douyin İndirici v1.4.0](https://github.com/bengutamga/douyin-indirici/releases/tag/v1.4.0)** · December 12, 2026
 - **[XNagram v1265](https://github.com/bengutamga/xnagram/releases/tag/v1265)** · December 12, 2026
 - **[Instagram İndirici v1.12.0](https://github.com/bengutamga/instagram-indirici/releases/tag/v1.12.0)** · December 12, 2026
 - **[Redmi Sunucu v0.9.18](https://github.com/bengutamga/redmi-sunucu/releases/tag/v0.9.18)** · December 12, 2026
-- **[Telemet v0.1.31](https://github.com/bengutamga/Telemet/releases/tag/v0.1.31)** · December 6, 2026
 
-## 🗂️ All projects (17)
+## 🗂️ All projects (18)
 
 <table>
 <tr><th colspan="3" align="left">📱 Android</th></tr>
@@ -67,6 +67,7 @@
 <tr><td width="44"><a href="https://github.com/bengutamga/instagram-indirici"><img src="kartlar/simge/instagram-indirici.svg" width="36"></a></td><td><a href="https://github.com/bengutamga/instagram-indirici"><b>Instagram İndirici</b></a><br><sub>Downloads public Instagram profiles in bulk. There is also an Android version and a Chrome extension.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/instagram-indirici/releases/latest"><code>v1.12.0</code></a></td></tr>
 <tr><td width="44"><a href="https://github.com/bengutamga/Mark-Down-42"><img src="kartlar/simge/Mark-Down-42.svg" width="36"></a></td><td><a href="https://github.com/bengutamga/Mark-Down-42"><b>Reels Gözlemci</b></a><br><sub>Watches the Instagram Reels feed and saves it to a dataset, so you can study how the feed reacts.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/Mark-Down-42/releases/latest"><code>v0.6.0</code></a></td></tr>
 <tr><td width="44"><a href="https://github.com/bengutamga/kimlik-merkezi"><img src="kartlar/simge/kimlik-merkezi.svg" width="36"></a></td><td><a href="https://github.com/bengutamga/kimlik-merkezi"><b>Kimlik Merkezi</b></a><br><sub>Collects your digital traces on your own computer and gives search and AI tools read-only access.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/kimlik-merkezi/releases/latest"><code>v0.3.0</code> <sub>pre-release</sub></a></td></tr>
+<tr><td width="44"><a href="https://github.com/bengutamga/klip-ayirici"><img src="kartlar/simge/klip-ayirici.svg" width="36"></a></td><td><a href="https://github.com/bengutamga/klip-ayirici"><b>Klip Ayırıcı</b></a><br><sub>Splits compilation videos into their clips: drop a video, get one file per clip, lossless.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/klip-ayirici/releases/latest"><code>v1.0.0</code></a></td></tr>
 <tr><th colspan="3" align="left">📱 💻 Android and Windows</th></tr>
 <tr><td width="44"><a href="https://github.com/bengutamga/tablet-ekran"><img src="kartlar/simge/tablet-ekran.svg" width="36"></a></td><td><a href="https://github.com/bengutamga/tablet-ekran"><b>TabletEkran</b></a><br><sub>Turns an old Android tablet into a wireless second screen for Windows.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/tablet-ekran/releases/latest"><code>v0.3.0</code></a></td></tr>
 </table>
