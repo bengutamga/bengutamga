@@ -23,7 +23,7 @@
 <a href="https://github.com/bengutamga/motorota"><img src="kartlar/ekran/motorota.png" width="200" alt="Screenshot of MotoRota"></a><br><br>
 <a href="https://github.com/bengutamga/motorota"><img src="kartlar/uygulama/motorota.png" width="28" align="absmiddle"> <b>MotoRota</b></a><br>
 <sub>Offline navigation for motorcycles. It can avoid motorways and you can remove roads you do not want.</sub><br><br>
-<a href="https://github.com/bengutamga/motorota/releases/latest">⬇️ Download</a> · <code>v0.3.0</code>
+<a href="https://github.com/bengutamga/motorota/releases/latest">⬇️ Download</a> · <code>veri-2027-01-01</code> <sub>pre-release</sub>
 </td>
 </tr></table>
 
@@ -40,11 +40,11 @@
 
 ## 🆕 Latest releases
 
+- **[MotoRota veri-2027-01-01](https://github.com/bengutamga/motorota/releases/tag/veri-2027-01-01)** · January 1, 2027
 - **[Redmi Sunucu v0.9.20](https://github.com/bengutamga/redmi-sunucu/releases/tag/v0.9.20)** · December 24, 2026
 - **[OpenPlayer v1.0.0-beta25](https://github.com/bengutamga/Openplayer/releases/tag/v1.0.0-beta25)** · December 15, 2026
 - **[XNagram v1266](https://github.com/bengutamga/xnagram/releases/tag/v1266)** · December 15, 2026
 - **[Klip Ayırıcı v1.0.1](https://github.com/bengutamga/klip-ayirici/releases/tag/v1.0.1)** · December 15, 2026
-- **[Douyin İndirici v1.4.0](https://github.com/bengutamga/douyin-indirici/releases/tag/v1.4.0)** · December 12, 2026
 
 ## 🗂️ All projects (18)
 
@@ -53,7 +53,7 @@
 <tr><td width="44"><a href="https://github.com/bengutamga/lanbeam"><img src="kartlar/uygulama/lanbeam.png" width="36"></a></td><td><a href="https://github.com/bengutamga/lanbeam"><b>LanBeam</b></a><br><sub>Fast file transfer between devices on the same network: PC to Android and Android to Android.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/lanbeam/releases/latest"><code>v0.5.1</code></a></td></tr>
 <tr><td width="44"><a href="https://github.com/bengutamga/Openplayer"><img src="kartlar/uygulama/Openplayer.png" width="36"></a></td><td><a href="https://github.com/bengutamga/Openplayer"><b>OpenPlayer</b></a><br><sub>An ad-free video and music player with the mpv engine, ASS subtitles, 360° video and network playback.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/Openplayer/releases/latest"><code>v1.0.0-beta25</code></a></td></tr>
 <tr><td width="44"><a href="https://github.com/bengutamga/Telemet"><img src="kartlar/uygulama/Telemet.png" width="36"></a></td><td><a href="https://github.com/bengutamga/Telemet"><b>Telemet</b></a><br><sub>Turns your phone into a GPS remote for DJI Osmo Action cameras: speed, route, altitude and lean angle.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/Telemet/releases/latest"><code>v0.1.31</code></a></td></tr>
-<tr><td width="44"><a href="https://github.com/bengutamga/motorota"><img src="kartlar/uygulama/motorota.png" width="36"></a></td><td><a href="https://github.com/bengutamga/motorota"><b>MotoRota</b></a><br><sub>Offline navigation for motorcycles. It can avoid motorways and you can remove roads you do not want.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/motorota/releases/latest"><code>v0.3.0</code></a></td></tr>
+<tr><td width="44"><a href="https://github.com/bengutamga/motorota"><img src="kartlar/uygulama/motorota.png" width="36"></a></td><td><a href="https://github.com/bengutamga/motorota"><b>MotoRota</b></a><br><sub>Offline navigation for motorcycles. It can avoid motorways and you can remove roads you do not want.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/motorota/releases/latest"><code>veri-2027-01-01</code> <sub>pre-release</sub></a></td></tr>
 <tr><td width="44"><a href="https://github.com/bengutamga/eski-kamera"><img src="kartlar/uygulama/eski-kamera.png" width="36"></a></td><td><a href="https://github.com/bengutamga/eski-kamera"><b>Eski Kamera</b></a><br><sub>Pick an old phone or camera, and your photos and videos are saved as if that device took them.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/eski-kamera/releases/latest"><code>v0.4.0</code></a></td></tr>
 <tr><td width="44"><a href="https://github.com/bengutamga/sayi-atolyesi"><img src="kartlar/uygulama/sayi-atolyesi.png" width="36"></a></td><td><a href="https://github.com/bengutamga/sayi-atolyesi"><b>Sayı Atölyesi</b></a><br><sub>An offline app that teaches numbers with pictures and sound.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/sayi-atolyesi/releases/latest"><code>v0.1.0</code></a></td></tr>
 <tr><td width="44"><a href="https://github.com/bengutamga/xnagram"><img src="kartlar/simge/xnagram.svg" width="36"></a></td><td><a href="https://github.com/bengutamga/xnagram"><b>XNagram</b></a><br><sub>A Telegram client based on Nagram X, with a translate button that is always visible.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/xnagram/releases/latest"><code>v1266</code></a></td></tr>
