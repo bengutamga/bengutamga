@@ -11,7 +11,7 @@
 <a href="https://github.com/bengutamga/Openplayer"><img src="kartlar/ekran/Openplayer.png" width="200" alt="Screenshot of OpenPlayer"></a><br><br>
 <a href="https://github.com/bengutamga/Openplayer"><img src="kartlar/uygulama/Openplayer.png" width="28" align="absmiddle"> <b>OpenPlayer</b></a><br>
 <sub>An ad-free video and music player with the mpv engine, ASS subtitles, 360° video and network playback.</sub><br><br>
-<a href="https://github.com/bengutamga/Openplayer/releases/latest">⬇️ Download</a> · <code>v1.0.0-beta25</code>
+<a href="https://github.com/bengutamga/Openplayer/releases/latest">⬇️ Download</a> · <code>v1.0.0-beta26</code> <sub>pre-release</sub>
 </td>
 <td width="33%" valign="top" align="center">
 <a href="https://github.com/bengutamga/Telemet"><img src="kartlar/ekran/Telemet.png" width="200" alt="Screenshot of Telemet"></a><br><br>
@@ -40,9 +40,9 @@
 
 ## 🆕 Latest releases
 
+- **[OpenPlayer v1.0.0-beta26](https://github.com/bengutamga/Openplayer/releases/tag/v1.0.0-beta26)** · January 1, 2027
 - **[MotoRota veri-2027-01-01](https://github.com/bengutamga/motorota/releases/tag/veri-2027-01-01)** · January 1, 2027
 - **[Redmi Sunucu v0.9.20](https://github.com/bengutamga/redmi-sunucu/releases/tag/v0.9.20)** · December 24, 2026
-- **[OpenPlayer v1.0.0-beta25](https://github.com/bengutamga/Openplayer/releases/tag/v1.0.0-beta25)** · December 15, 2026
 - **[XNagram v1266](https://github.com/bengutamga/xnagram/releases/tag/v1266)** · December 15, 2026
 - **[Klip Ayırıcı v1.0.1](https://github.com/bengutamga/klip-ayirici/releases/tag/v1.0.1)** · December 15, 2026
 
@@ -51,7 +51,7 @@
 <table>
 <tr><th colspan="3" align="left">📱 Android</th></tr>
 <tr><td width="44"><a href="https://github.com/bengutamga/lanbeam"><img src="kartlar/uygulama/lanbeam.png" width="36"></a></td><td><a href="https://github.com/bengutamga/lanbeam"><b>LanBeam</b></a><br><sub>Fast file transfer between devices on the same network: PC to Android and Android to Android.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/lanbeam/releases/latest"><code>v0.5.1</code></a></td></tr>
-<tr><td width="44"><a href="https://github.com/bengutamga/Openplayer"><img src="kartlar/uygulama/Openplayer.png" width="36"></a></td><td><a href="https://github.com/bengutamga/Openplayer"><b>OpenPlayer</b></a><br><sub>An ad-free video and music player with the mpv engine, ASS subtitles, 360° video and network playback.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/Openplayer/releases/latest"><code>v1.0.0-beta25</code></a></td></tr>
+<tr><td width="44"><a href="https://github.com/bengutamga/Openplayer"><img src="kartlar/uygulama/Openplayer.png" width="36"></a></td><td><a href="https://github.com/bengutamga/Openplayer"><b>OpenPlayer</b></a><br><sub>An ad-free video and music player with the mpv engine, ASS subtitles, 360° video and network playback.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/Openplayer/releases/latest"><code>v1.0.0-beta26</code> <sub>pre-release</sub></a></td></tr>
 <tr><td width="44"><a href="https://github.com/bengutamga/Telemet"><img src="kartlar/uygulama/Telemet.png" width="36"></a></td><td><a href="https://github.com/bengutamga/Telemet"><b>Telemet</b></a><br><sub>Turns your phone into a GPS remote for DJI Osmo Action cameras: speed, route, altitude and lean angle.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/Telemet/releases/latest"><code>v0.1.31</code></a></td></tr>
 <tr><td width="44"><a href="https://github.com/bengutamga/motorota"><img src="kartlar/uygulama/motorota.png" width="36"></a></td><td><a href="https://github.com/bengutamga/motorota"><b>MotoRota</b></a><br><sub>Offline navigation for motorcycles. It can avoid motorways and you can remove roads you do not want.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/motorota/releases/latest"><code>veri-2027-01-01</code> <sub>pre-release</sub></a></td></tr>
 <tr><td width="44"><a href="https://github.com/bengutamga/eski-kamera"><img src="kartlar/uygulama/eski-kamera.png" width="36"></a></td><td><a href="https://github.com/bengutamga/eski-kamera"><b>Eski Kamera</b></a><br><sub>Pick an old phone or camera, and your photos and videos are saved as if that device took them.</sub></td><td align="right" nowrap><a href="https://github.com/bengutamga/eski-kamera/releases/latest"><code>v0.4.0</code></a></td></tr>
